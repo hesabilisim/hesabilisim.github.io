@@ -1,3 +1,1 @@
-# AdMob app-ads.txt — Tiles Match – Block Puzzle
-# AdMob → Apps → app-ads.txt sekmesindeki satırı buraya yapıştırın (yorum işaretini kaldırıp pub kimliğinizi yazın):
-# google.com, pub-XXXXXXXXXXXXXXXX, DIRECT, f08c47fec0942fa0
+google.com, pub-8508401599010505, DIRECT, f08c47fec0942fa0
